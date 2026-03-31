@@ -1,0 +1,36 @@
+body{
+    background-color: darkcyan;
+   
+}
+form{
+    width: 500px;
+    height: 400px;
+    background-color: white;
+    margin: 0 auto;
+    border-radius: 3px;
+    display: flex;
+    flex-flow: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.field{
+    margin: 5px;
+    width: 300px;
+
+}
+.password{
+    margin: 5px;
+    width: 300px;
+}
+.title {
+    background-color: bisque;
+    width: 500px;
+    height: 100px;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    margin: 0;
+    
+
+}

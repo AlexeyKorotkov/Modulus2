@@ -1,0 +1,13 @@
+header{
+    background: rgba(217, 217, 217, 0.1);
+    position: absolute;
+    width: 1512px;
+    height: 196.4px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+a{
+    text-decoration: none;
+    color: #3D6FB4;
+}
